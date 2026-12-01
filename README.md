@@ -1,59 +1,95 @@
-# 💰 Richest People Data Analysis (EDA)
+# 💰 Richest People Data Analysis
 
-This project performs an Exploratory Data Analysis (EDA) on a dataset of the richest individuals across the world using Python and visualization libraries.
+## 📌 About the Project
 
-## 📂 Files
+Richest People Data Analysis is a Python-based Exploratory Data Analysis (EDA) project that explores wealth distribution among the world's richest individuals.
 
-- `rich.ipynb`: Jupyter Notebook containing the complete analysis and visualizations.
-- `richest.csv`: Dataset used for the analysis.
+The project focuses on analyzing individual net worth, country-wise wealth distribution, industry-wise wealth patterns, and changes in billionaire wealth through data analysis and visualization.
 
-## 🧰 Technologies Used
+## 🎯 Project Objectives
+
+- Explore the world's richest individuals.
+- Analyze individual net worth and wealth distribution.
+- Identify leading industries based on total wealth.
+- Compare wealthy individuals across different countries.
+- Analyze wealth growth and decline.
+- Explore wealth distribution in India.
+
+## 🛠️ Technologies Used
 
 - Python
 - Pandas
 - NumPy
 - Matplotlib
+- Jupyter Notebook
 
-## 📊 Project Overview
+## 📂 Project Structure
 
-### 🧹 Data Cleaning:
-- Removed unnecessary columns (`Unnamed: 7` to `Unnamed: 10`)
-- Removed rows with null values
-- Replaced inconsistent country names (e.g., `Canda` → `Canada`)
-- Cleaned currency symbols and converted net worth to numeric format
+```text
+Richest_People_Data_Analysis/
+│
+├── data/
+│   └── richest.csv
+│
+├── notebooks/
+│   └── richest_people_analysis.ipynb
+│
+├── README.md
+└── requirements.txt
+```
 
-### 🔍 Insights & Transformations:
-- Analyzed `Total Net Worth`, `$ Last Change`, and `$ YTD Change` values
-- Handled formatted strings (`$`, `K`, `M`, `B`) and converted them to numerical values
+## 🔍 Project Workflow
 
-### 📈 Visualizations:
-- Bar chart of richest people in **India**
-- Total net worth by **Industry**
-- Industry-wise wealth distribution for **India**
-- Pie chart showing the **top 10 countries** by number of rich individuals
-- Bar chart of **Last Change** in wealth for Indian individuals, color-coded by gain or loss
+### 1. Data Loading
+- Import the dataset using Pandas.
+- Examine rows, columns, and data types.
+- Understand the structure of the dataset.
 
-## 🇮🇳 Focused Analysis on India:
-- Displayed all Indian billionaires
-- Plotted industry distribution
-- Highlighted net worth and wealth changes for Indian individuals
+### 2. Data Preprocessing
+- Handle missing values.
+- Remove unnecessary columns.
+- Clean inconsistent country names.
+- Convert currency values into numerical formats.
+- Prepare data for analysis.
 
-## 🔍 Sample Queries
-- Who are the richest people in India?
-- What are the most profitable industries?
-- Which countries have the highest number of billionaires?
-- How has wealth changed recently?
+### 3. Exploratory Data Analysis
+- Analyze individual net worth.
+- Explore industry-wise wealth distribution.
+- Compare countries based on wealthy individuals.
+- Analyze wealth changes.
+- Perform India-focused analysis.
 
+### 4. Data Visualization
+- Bar charts for wealth comparisons.
+- Pie charts for country-wise distribution.
+- Industry-wise wealth visualizations.
+- Wealth gain and loss comparisons.
 
-## 📬 How to Use
+## 📊 Key Analysis Questions
 
-1. Clone the repository
-2. Open `rich.ipynb` in Jupyter Notebook
-3. Run the cells step by step
+1. Who are the wealthiest individuals?
+2. Which industries generate the highest wealth?
+3. Which countries have the most wealthy individuals?
+4. How does net worth vary across industries?
+5. What are the wealth trends among Indian billionaires?
 
-## 📑 License
+## ⚙️ Installation
 
-This project is for educational purposes only.
+```bash
+git clone YOUR_REPOSITORY_URL
+cd Richest_People_Data_Analysis
+pip install -r requirements.txt
+jupyter notebook
+```
 
----
+Open the notebook and execute the cells to explore the analysis.
 
+## 👨‍💻 Author
+
+**Sai Chaitanya Arava**
+
+GitHub: https://github.com/YOUR_USERNAME
+
+## 📄 License
+
+This project is intended for educational and learning purposes.
