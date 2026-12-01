@@ -88,7 +88,7 @@ Open the notebook and execute the cells to explore the analysis.
 
 **Sai Chaitanya Arava**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Chaitanya3312
 
 ## 📄 License
 
